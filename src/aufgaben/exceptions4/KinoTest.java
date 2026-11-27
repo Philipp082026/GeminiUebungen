@@ -1,4 +1,4 @@
-package aufgaben.exceptions4;
+package aufgaben.exceptions4; // Fokus: Vererbung bei Exceptions, gemeinsame Basis-Exception, polymorphes Fangen
 
 public class KinoTest {
     

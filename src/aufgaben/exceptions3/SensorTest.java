@@ -20,7 +20,7 @@ public class SensorTest {
             } catch (Exception ex) {
                 System.out.printf("ALLGEMEINER FEHLER (%s): %s%n", ex.getClass().getSimpleName(), ex.getMessage());
             } finally {
-                s.trennen(); // Garantiert aufraeumen!
+                s.trennen(); // Garantiertes Aufraeumen!
             }
         }
     }
