@@ -11,7 +11,7 @@ public class BankService {
             nach.einzahlen(betrag);
             System.out.printf("Ueberweisung ueber %.2f EUR erfolgreich abgeschlossen.%n", betrag);
         } catch (TransferFehlgeschlagenException ex) { 
-            try { // try und if Blöcke können vertauscht werden, das Ergebnis wäre auf das Selbe 
+            try { // try und if Blöcke können vertauscht werden, das Ergebnis wäre das Selbe 
                 if (abhebungErfolgt) {
                     von.einzahlen(betrag);
                     System.out.printf("ROLLBACK: %.2f EUR wurden an %s zurueckgebucht!%n", betrag, von.getIban());
